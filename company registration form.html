@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Registration Form</title>
+</head>
+<body>
+
+    <h1><b>Sareto and sons company</b></h1>
+
+    <form method="post" action="#">
+
+        <!-- Personal Information -->
+        <fieldset>
+            <legend><b>Personal Information</b></legend>
+
+            <label for="fullname"><b>Full Name:</b></label><br>
+            <input type="text" id="fullname" name="fullname"
+                   minlength="3" maxlength="50" required>
+            <br><br>
+
+            <label for="email"><b>Email Address:</b></label><br>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+
+            <label for="phone"><b>Phone Number:</b></label><br>
+            <input type="tel" id="phone" name="phone"
+                   pattern="[0-9]{10}"
+                   placeholder="0712345678"
+                   required>
+            <br><br>
+
+        </fieldset>
+
+        <br>
+
+        <!-- Company Information -->
+        <fieldset>
+            <legend><b>Company Information</b></legend>
+
+            <label for="company"><b>Company Name:</b></label><br>
+            <input type="text" id="company" name="company"
+                   minlength="2" maxlength="50" required>
+            <br><br>
+
+            <label for="website"><b>Company Website:</b></label><br>
+            <input type="url" id="website" name="website"
+                   placeholder="https://example.com" required>
+            <br><br>
+
+            <label for="size"><b>Company Size:</b></label><br>
+            <select id="size" name="size" required>
+                <option value="">--Select Company Size--</option>
+                <option>1 - 10 Employees</option>
+                <option>11 - 50 Employees</option>
+                <option>51 - 200 Employees</option>
+                <option>201 - 500 Employees</option>
+                <option>500+ Employees</option>
+            </select>
+            <br><br>
+
+            <label for="industry"><b>Industry:</b></label><br>
+            <input type="text" id="industry" name="industry"
+                   minlength="3" maxlength="40" required>
+            <br><br>
+
+        </fieldset>
+
+        <br>
+
+        <!-- Service Request -->
+        <fieldset>
+            <legend><b>Service Request</b></legend>
+
+            <label><b>Service Type:</b></label><br>
+
+            <input type="radio" id="web" name="service" value="Web Development" required>
+            <label for="web">Web Development</label><br>
+
+            <input type="radio" id="app" name="service" value="Mobile App Development">
+            <label for="app">Mobile App Development</label><br>
+
+            <input type="radio" id="design" name="service" value="Graphic Design">
+            <label for="design">Graphic Design</label><br>
+
+            <input type="radio" id="consulting" name="service" value="IT Consulting">
+            <label for="consulting">IT Consulting</label>
+
+            <br><br>
+
+            <label><b>Preferred Contact Method:</b></label><br>
+
+            <input type="checkbox" id="contactEmail" name="contact" value="Email">
+            <label for="contactEmail">Email</label><br>
+
+            <input type="checkbox" id="contactPhone" name="contact" value="Phone">
+            <label for="contactPhone">Phone</label><br>
+
+            <input type="checkbox" id="contactWhatsapp" name="contact" value="WhatsApp">
+            <label for="contactWhatsapp">WhatsApp</label>
+
+            <br><br>
+
+            <label for="date"><b>Appointment Date:</b></label><br>
+            <input type="date" id="date" name="date"
+                   min="2026-01-01"
+                   max="2027-12-31"
+                   required>
+            <br><br>
+
+            <label for="time"><b>Appointment Time:</b></label><br>
+            <input type="time" id="time" name="time" required>
+            <br><br>
+
+            <label for="budget"><b>Budget Range (KES):</b></label><br>
+            <input type="number" id="budget" name="budget"
+                   min="1000" max="1000000" required>
+            <br><br>
+
+        </fieldset>
+
+        <br>
+
+        <!-- Message and Agreement -->
+        <fieldset>
+            <legend><b>Message and Agreement</b></legend>
+
+            <label for="message"><b>Additional Information:</b></label><br>
+            <textarea id="message" name="message"
+                      rows="5" cols="40"
+                      minlength="10"
+                      maxlength="500"
+                      required></textarea>
+
+            <br><br>
+
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">
+                I agree to the Terms and Conditions
+            </label>
+
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Submit Form">
+        <input type="reset" value="Reset Form">
+
+    </form>
+
+</body>
+</html>
